@@ -15,7 +15,7 @@ nav {
   display: flex;
   justify-content: space-between;
   padding: 15px 50px;
-  background: rgba(0,0,0,0.7);
+  background: rgba(0,0,0,0.8);
   color: white;
   position: sticky;
   top: 0;
@@ -58,12 +58,12 @@ nav a {
 .btn:hover {
   background: black;
   color: white;
+  transform: scale(1.05);
 }
 
 /* Section Title */
 .section-title {
   text-align: center;
-  font-size: 2rem;
   margin-bottom: 40px;
 }
 
@@ -85,14 +85,8 @@ nav a {
   box-shadow: 0 15px 30px rgba(0,0,0,0.1);
 }
 
-.card i {
-  font-size: 30px;
-  margin-bottom: 10px;
-  color: #667eea;
-}
-
 .card:hover {
-  transform: translateY(-12px);
+  transform: translateY(-10px);
 }
 
 /* About */
@@ -106,7 +100,7 @@ nav a {
 
 .about img {
   width: 300px;
-  border-radius: 10px;
+  border-radius: 15px;
 }
 
 /* Testimonials */
@@ -115,12 +109,19 @@ nav a {
   background: #f4f6f9;
 }
 
+.testimonial-box {
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  width: 60%;
+  border-radius: 10px;
+}
+
 /* Pricing */
 .pricing {
   display: flex;
   justify-content: center;
   gap: 30px;
-  flex-wrap: wrap;
 }
 
 .price-card {
@@ -128,7 +129,6 @@ nav a {
   padding: 25px;
   border-radius: 15px;
   text-align: center;
-  width: 220px;
 }
 
 .popular {
@@ -148,11 +148,4 @@ footer {
   padding: 20px;
   background: #111;
   color: white;
-}
-
-/* Responsive */
-@media(max-width:768px){
-  .hero h1 {
-    font-size: 2rem;
-  }
 }
